@@ -1,0 +1,212 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    border-bottom: solid 2px black;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+ul {
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+}
+ul li {
+    list-style: none;
+}
+ul li a{
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    color: #000;
+}
+.newbtn{
+    margin-left: auto;
+    display: flex;
+    gap: 20px;
+}
+.btn{
+    background: white;
+    border: none;
+}
+.btn i{
+    font-size: 20px;
+}
+.shop{
+    margin-left: auto;
+    padding: 20px;
+    border-left: #000 solid 2px;
+}
+.hero{
+    padding: 50px 0;
+}
+.hero .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.maintext{
+    width: 50%;
+}
+.btnskrol{
+    transform: rotate(180deg);
+    border: none;
+    background: none;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.h5_chair{
+    display: flex;
+    margin-bottom: 60px;
+    gap: 5px;
+    font-size: 14px;
+    font-weight: 600;
+}
+.h5_chair span{
+    font-size: 14px;
+    font-weight: 600;
+    color: #17183b4f;
+}
+.h1_info{
+    font-weight: 700;
+    font-size: 44px;
+    margin-bottom: 20px;
+}
+.rating{
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    margin-bottom: 20px;
+}
+.rating span{
+    font-weight: 600;
+    font-size: 24px;
+}
+.star i{
+    color: #FFC41F;
+}
+.star span{
+    font-size: 14px;
+}
+.title{
+    margin-bottom: 50px;
+    width: 440px;
+    font-weight: 400;
+    font-size: 16px;
+}
+.cricle_info{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+.cricle1{
+    border-radius: 50%;
+    background-color:#C1BDB3;
+    width: 15px;
+    height: 15px;
+    box-shadow: 10px 2px 20px #C1BDB3;
+}
+.cricle2{
+    border-radius: 50%;
+    background-color: #58737D;
+    width: 15px;
+    height: 15px;
+    box-shadow: 10px 2px 20px #C1BDB3;
+}
+.cricle3{
+    border-radius: 50%;
+    background-color: #545454;
+    width: 15px;
+    height: 15px;
+    box-shadow: 10px 2px 20px #C1BDB3;
+}
+.cricle4{
+    border-radius: 50%;
+    background-color: #CBA5A5;
+    width: 15px;
+    height: 15px;
+    box-shadow: 10px 2px 20px #C1BDB3;
+}
+.shopinfo{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.shop_title{
+    border: solid 1px black;
+    border-radius: 5px;
+    font-size: 20px;
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    padding: 5px 30px;
+}
+.shop_btn{
+    font-size: 30px;
+    border: none;
+    background: none;
+}
+.shop_info{
+    color: white;
+    background-color: #3AA39F;
+    border: solid 1px;
+    border-radius: 5px;
+    padding: 0 20px;
+}
+.shop_span{
+    display: flex;
+    font-weight: 600;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+.shop_day{
+    font-weight: 400;
+    font-size: 14px;
+}
+.img_box{
+    width: 50%;
+}
+
+.img_span{
+    display: flex;
+    justify-content: end;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+#font_img{
+    width: 50%;
+}
+.img_box img{
+    width: 100%;
+}
+.imgscrol{
+    display: flex;
+    justify-content: end;
+    gap: 40px;
+}
+.img_scrol{
+    border: none;
+    background: none;
+}
+.shop_photo{
+    display: flex;
+    justify-content: space-between;
+}
+.shopphoto{
+    width: 18%;
+    border: 2px solid rgba(0, 0, 0, 0.303);
+    border-radius: 10px;
+    padding: 5px;
+    transition: all 0.3 ease-in-out;
+    cursor: pointer;
+}
+.shopphoto:hover{
+    border: solid 2px #3AA39F;
+}
